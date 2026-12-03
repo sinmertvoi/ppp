@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сборка — найди команду для проекта</title>
+  <meta name="description" content="Сборка — сервис, где авторы студенческих проектов находят участников, а желающие выбирают вакансию и подают заявку.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#" data-action="skip">К содержимому</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">С</span><span>Сборка</span></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">☰</button>
+      <nav id="nav-links" class="nav-links" aria-label="Основное меню"></nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>Прототип интерфейса. Данные пока хранятся в браузере (localStorage); на следующем этапе их заменят сервер и база данных.</p>
+      <button class="btn ghost small" type="button" data-action="reset-demo">Сбросить демо-данные</button>
+    </div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

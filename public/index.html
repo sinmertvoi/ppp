@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сборка — идеи начинаются вместе</title>
+  <meta name="description" content="Сборка — сервис, где авторы студенческих проектов находят участников, а желающие выбирают вакансию и подают заявку.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ctext y=%2752%27 font-size=%2756%27 fill=%27%23ff1744%27%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#/" data-action="skip">К содержимому</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">✦</span><span>Сборка</span></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">☰</button>
+      <nav id="nav-links" class="nav-links" aria-label="Основное меню"></nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>Сборка — место, где идеи находят людей, а люди — свои команды.</p>
+    </div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
